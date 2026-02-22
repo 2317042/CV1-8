@@ -1,0 +1,2 @@
+#Draw a straight line on a blank image using OpenCV.
+import cv2, numpy as np; img = np.zeros((400,400,3),np.uint8); cv2.line(img,(50,50),(350,350),(0,255,0),5); cv2.imshow("Line", img); cv2.waitKey(0)

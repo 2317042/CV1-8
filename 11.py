@@ -1,0 +1,2 @@
+#Display multiple shapes on a single image window.
+import cv2, numpy as np; img = np.zeros((400,400,3),np.uint8); cv2.line(img,(50,50),(350,350),(0,255,0),5); cv2.rectangle(img,(50,50),(350,350),(255,0,0),5); cv2.circle(img,(200,200),100,(0,0,255),5); cv2.ellipse(img,(200,200),(100,50),0,0,360,(255,255,0),5); cv2.putText(img,"Hello OpenCV!",(50,200),cv2.FONT_HERSHEY_SIMPLEX,1,(255,255,255),2); cv2.imshow("Shapes", img); cv2.waitKey(0)

@@ -1,0 +1,2 @@
+#Convert a given color image into grayscale.
+import cv2; img = cv2.imread("C:\\Users\\ACER\\Desktop\\CV exercise\\Basics of OpenCV\\img.jpg"); gray = cv2.cvtColor(img, cv2.COLOR_BGR2GRAY); cv2.imshow("Grayscale", gray); cv2.waitKey(0)
